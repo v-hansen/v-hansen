@@ -10,7 +10,7 @@ I’m a Solution Architect and Software Engineer with 16+ years of experience de
 
 ✅ Scalable and distributed architectures
 
-✅ Cloud-native development (AWS, GCP)
+✅ Cloud-native development (AWS)
 
 ✅ E-commerce platforms, online payments & checkout flows
 
