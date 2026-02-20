@@ -1,66 +1,76 @@
 <br/>
 
-## 👋 Hey there, I'm Vitor Hansen!
+# 👋 Hi, I'm Vitor Hansen
 
-🚀 Tech Manager | Solution Architect | Full-Stack Engineer | Cloud & E-commerce Specialist
+🚀 Solutions Architect at Amazon
 
-I’m a Solution Architect and Software Engineer with 16+ years of experience designing scalable, high-performance systems. My expertise spans e-commerce architectures, cloud computing, integrations, and security compliance (PCI DSS).
+I design and scale systems — and the teams behind them.
 
-🔹 Specialties:
+Currently working as a Solutions Architect at Amazon, partnering with enterprise customers to modernize architectures, improve resilience, and optimize cloud cost at scale.
 
-✅ Scalable and distributed architectures
-
-✅ Cloud-native development (AWS)
-
-✅ E-commerce platforms, online payments & checkout flows
-
-✅ API design, integrations, and performance optimization
-
-I thrive on solving complex technical challenges, designing robust cloud solutions, and helping businesses scale through modern architectures and integrations.
+With 16+ years in software engineering, I operate at the intersection of architecture, business strategy, and engineering leadership — driving clarity in complex environments and enabling teams to deliver high-impact solutions.
 
 ---
 
-## 🔥 **Tech Stack & Tools**  
+## 🧭 Leadership & Engineering Philosophy
 
-### **👨‍💻 Programming Languages**
-![Javascript](https://img.shields.io/badge/Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)
-![Typescript](https://img.shields.io/badge/Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)
-![Nodejs](https://img.shields.io/badge/Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)
-![.Net](https://img.shields.io/badge/.net-5d2a90?style=for-the-badge&logo=.net&logoColor=white)
-![Java](https://img.shields.io/badge/java-ea242e?style=for-the-badge&logo=java&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-c318d2?style=for-the-badge&labelColor=black&logo=Kotlin)
+I believe strong engineering organizations are built on:
 
-### **⚡ Frontend**
-![React](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)
-![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+- Clear technical vision
+- Scalable and resilient architectures
+- Ownership and accountability
+- Operational excellence & observability
+- Cost-aware cloud design
+- Continuous learning culture
 
-### **📱 Mobile**
-![Swift](https://img.shields.io/badge/Swift-f4431f?style=for-the-badge&labelColor=black&logo=Swift)
-![Kotlin](https://img.shields.io/badge/Kotlin-c318d2?style=for-the-badge&labelColor=black&logo=Kotlin)
-
-### **☁️ Cloud & DevOps**
-![AWS](https://img.shields.io/badge/Aws-fd9824?style=for-the-badge&logo=aws&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-2da0ea?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-2da0ea?style=for-the-badge&logo=kubernetes&logoColor=white)
-
-### **💾 Databases**  
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)  
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)  
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazon-dynamodb&logoColor=white)  
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)  
-![Redis](https://img.shields.io/badge/redis-a32422?style=for-the-badge&logo=redis&logoColor=white)  
-
-
-### **🛠️ Tools & Others**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+I’m comfortable leading technical direction, mentoring engineers, reviewing architectures, and aligning long-term strategy with business goals.
 
 ---
 
+## 🏗️ What I Focus On
+
+🔹 Distributed & event-driven systems  
+🔹 Cloud-native architecture on AWS  
+🔹 Large-scale e-commerce & marketplace integrations  
+🔹 Payment systems & high-availability checkout flows  
+🔹 System modernization & legacy decomposition  
+🔹 Technical leadership & cross-functional alignment  
 
 ---
 
-## 📈 **GitHub Stats**  
+## 🧠 Engineering Strengths
+
+- Architecture design & review  
+- Scaling systems under high load  
+- Reliability & fault tolerance patterns  
+- Clean Architecture & maintainability  
+- API-first platform design  
+- Performance & cost optimization  
+- Security & compliance (PCI DSS)  
+- Bridging business context with technical execution  
+
+---
+
+## 🔥 Tech Stack
+
+### Backend
+JavaScript • TypeScript • Node.js • .NET • Java • Kotlin  
+
+### Frontend
+React • Next.js  
+
+### Mobile
+Kotlin • Swift • Objective-c • React Native
+
+### Cloud & DevOps
+AWS • Docker • Infrastructure as Code  
+
+### Databases
+MongoDB • PostgreSQL • MySQL • DynamoDB • SQL Server • Redis  
+
+---
+
+## 📈 GitHub Stats  
 
 <br/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=v-hansen&theme=tokyonight&hide_border=true"/>
@@ -70,9 +80,12 @@ I thrive on solving complex technical challenges, designing robust cloud solutio
 
 ---
 
-## 📫 **Let's Connect!**  
-- 💼 [LinkedIn](https://www.linkedin.com/in/vitor-hansen)
-- 📝 [Medium](https://medium.com/@vitorhansen)  
 
+## 📫 Let’s Connect
 
-🔥 _Always learning, always building!_  
+💼 LinkedIn: https://www.linkedin.com/in/vitor-hansen  
+📝 Medium: https://medium.com/@vitorhansen  
+
+---
+
+🔥 _Design for scale. Lead with clarity. Build with purpose._
