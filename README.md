@@ -4,11 +4,11 @@
 
 🚀 Solutions Architect at Amazon
 
-I design and scale systems — and the teams behind them.
+I design and scale systems, and the teams behind them.
 
 Currently working as a Solutions Architect at Amazon, partnering with enterprise customers to modernize architectures, improve resilience, and optimize cloud cost at scale.
 
-With 16+ years in software engineering, I operate at the intersection of architecture, business strategy, and engineering leadership — driving clarity in complex environments and enabling teams to deliver high-impact solutions.
+With 16+ years in software engineering, I operate at the intersection of architecture, business strategy, and engineering leadership, driving clarity in complex environments and enabling teams to deliver high-impact solutions.
 
 ---
 
