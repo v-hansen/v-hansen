@@ -38,10 +38,15 @@ I lead technical direction, mentor engineers, review architectures, and align lo
 ## 🏗️ What I Focus On
 
 🔹 Agentic AI systems and AI-assisted engineering (Kiro, MCP, spec-driven development)
+
 🔹 Cloud-native and event-driven architecture on AWS
+
 🔹 System modernization and legacy decomposition
+
 🔹 Large-scale e-commerce and marketplace integrations
+
 🔹 Payment systems and high-availability checkout flows
+
 🔹 Technical leadership and cross-functional alignment
 
 ---
