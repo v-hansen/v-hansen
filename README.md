@@ -49,3 +49,9 @@ Before agents took most of my time, I worked on large-scale e-commerce, marketpl
 
 - [LinkedIn](https://www.linkedin.com/in/vitor-hansen)
 - [Medium](https://medium.com/@vitorhansen)
+
+## 📈 GitHub Stats
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=v-hansen&theme=tokyonight&hide_border=true"/>
+
+![](https://komarev.com/ghpvc/?username=v-hansen&color=blue)
